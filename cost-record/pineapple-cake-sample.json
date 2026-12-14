@@ -1,0 +1,328 @@
+{
+  "format": "fcc-cost-record",
+  "version": 2,
+  "exportedAt": "2026-12-14T00:00:00.000Z",
+  "settings": null,
+  "ingredients": [
+    {
+      "id": "idemosugar",
+      "name": "糖粉",
+      "dim": "mass",
+      "yieldPct": "100",
+      "createdAt": "2026-12-01T03:00:00.000Z"
+    },
+    {
+      "id": "idemomilk",
+      "name": "奶粉",
+      "dim": "mass",
+      "yieldPct": "100",
+      "createdAt": "2026-12-03T06:00:00.000Z"
+    },
+    {
+      "id": "idemopine",
+      "name": "土鳳梨餡",
+      "dim": "mass",
+      "yieldPct": "100",
+      "createdAt": "2026-12-05T07:00:00.000Z"
+    },
+    {
+      "id": "idemomelon",
+      "name": "冬瓜鳳梨餡",
+      "dim": "mass",
+      "yieldPct": "100",
+      "createdAt": "2026-12-05T08:00:00.000Z"
+    },
+    {
+      "id": "idemoflour",
+      "name": "低筋麵粉",
+      "dim": "mass",
+      "yieldPct": "100",
+      "createdAt": "2026-12-08T05:00:00.000Z"
+    },
+    {
+      "id": "idemoegg",
+      "name": "雞蛋",
+      "dim": "mass",
+      "yieldPct": "88",
+      "createdAt": "2026-12-10T04:00:00.000Z"
+    },
+    {
+      "id": "idemobutter",
+      "name": "奶油",
+      "dim": "mass",
+      "yieldPct": "100",
+      "createdAt": "2026-12-12T02:00:00.000Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "pdemopineapple",
+      "name": "鳳梨酥",
+      "semi": false,
+      "outQty": "30",
+      "outUnit": "pc",
+      "countLabel": "個",
+      "lines": [
+        {
+          "id": "ldemo1",
+          "ref": "ing",
+          "refId": "idemobutter",
+          "qty": "231",
+          "unit": "g"
+        },
+        {
+          "id": "ldemo2",
+          "ref": "ing",
+          "refId": "idemosugar",
+          "qty": "71",
+          "unit": "g"
+        },
+        {
+          "id": "ldemo3",
+          "ref": "ing",
+          "refId": "idemoegg",
+          "qty": "71",
+          "unit": "g"
+        },
+        {
+          "id": "ldemo4",
+          "ref": "ing",
+          "refId": "idemoflour",
+          "qty": "356",
+          "unit": "g"
+        },
+        {
+          "id": "ldemo5",
+          "ref": "ing",
+          "refId": "idemomilk",
+          "qty": "46",
+          "unit": "g"
+        },
+        {
+          "id": "ldemo6",
+          "ref": "ing",
+          "refId": "idemopine",
+          "qty": "380",
+          "unit": "g"
+        },
+        {
+          "id": "ldemo7",
+          "ref": "ing",
+          "refId": "idemomelon",
+          "qty": "380",
+          "unit": "g"
+        }
+      ],
+      "createdAt": "2026-12-13T02:00:00.000Z",
+      "updatedAt": "2026-12-13T02:00:00.000Z"
+    }
+  ],
+  "purchases": [
+    {
+      "id": "udemosugar",
+      "date": "2026-12-01",
+      "ingredientId": "idemosugar",
+      "ingredientName": "糖粉",
+      "qty": "5",
+      "unit": "kg",
+      "amount": "225",
+      "createdAt": "2026-12-01T03:00:00.000Z"
+    },
+    {
+      "id": "udemomilk",
+      "date": "2026-12-03",
+      "ingredientId": "idemomilk",
+      "ingredientName": "奶粉",
+      "qty": "5",
+      "unit": "lb",
+      "amount": "1150",
+      "createdAt": "2026-12-03T06:00:00.000Z"
+    },
+    {
+      "id": "udemopine",
+      "date": "2026-12-05",
+      "ingredientId": "idemopine",
+      "ingredientName": "土鳳梨餡",
+      "qty": "10",
+      "unit": "kg",
+      "amount": "3750",
+      "createdAt": "2026-12-05T07:00:00.000Z"
+    },
+    {
+      "id": "udemomelon",
+      "date": "2026-12-05",
+      "ingredientId": "idemomelon",
+      "ingredientName": "冬瓜鳳梨餡",
+      "qty": "10",
+      "unit": "kg",
+      "amount": "1600",
+      "createdAt": "2026-12-05T08:00:00.000Z"
+    },
+    {
+      "id": "udemoflour",
+      "date": "2026-12-08",
+      "ingredientId": "idemoflour",
+      "ingredientName": "低筋麵粉",
+      "qty": "22",
+      "unit": "kg",
+      "amount": "660",
+      "createdAt": "2026-12-08T05:00:00.000Z"
+    },
+    {
+      "id": "udemoegg",
+      "date": "2026-12-10",
+      "ingredientId": "idemoegg",
+      "ingredientName": "雞蛋",
+      "qty": "30",
+      "unit": "tw_jin",
+      "amount": "1500",
+      "createdAt": "2026-12-10T04:00:00.000Z"
+    },
+    {
+      "id": "udemobutter",
+      "date": "2026-12-12",
+      "ingredientId": "idemobutter",
+      "ingredientName": "奶油",
+      "qty": "10",
+      "unit": "lb",
+      "amount": "2000",
+      "createdAt": "2026-12-12T02:00:00.000Z"
+    }
+  ],
+  "costs": [
+    {
+      "id": "cdemorent",
+      "date": "2026-12-01",
+      "category": "租金",
+      "item": "店面租金",
+      "amount": "6000",
+      "createdAt": "2026-12-01T09:00:00.000Z"
+    },
+    {
+      "id": "cdemopack",
+      "date": "2026-12-02",
+      "category": "包材",
+      "item": "鳳梨酥盒與袋子",
+      "amount": "1500",
+      "createdAt": "2026-12-02T09:00:00.000Z"
+    },
+    {
+      "id": "cdemostaff",
+      "date": "2026-12-05",
+      "category": "人事",
+      "item": "兼職薪資",
+      "amount": "15000",
+      "createdAt": "2026-12-05T09:00:00.000Z"
+    },
+    {
+      "id": "cdemoother",
+      "date": "2026-12-06",
+      "category": "其他",
+      "item": "清潔用品",
+      "amount": "1000",
+      "createdAt": "2026-12-06T09:00:00.000Z"
+    },
+    {
+      "id": "cdemoutil",
+      "date": "2026-12-10",
+      "category": "水電瓦斯",
+      "item": "水電瓦斯",
+      "amount": "2000",
+      "createdAt": "2026-12-10T09:00:00.000Z"
+    }
+  ],
+  "revenue": [
+    {
+      "month": "2026-12",
+      "total": "52500",
+      "days": "26",
+      "updatedAt": "2026-12-14T00:00:00.000Z"
+    }
+  ],
+  "sales": [
+    {
+      "id": "sdemo01",
+      "date": "2026-12-01",
+      "amount": "3200",
+      "createdAt": "2026-12-01T12:00:00.000Z"
+    },
+    {
+      "id": "sdemo02",
+      "date": "2026-12-02",
+      "amount": "3650",
+      "createdAt": "2026-12-02T12:00:00.000Z"
+    },
+    {
+      "id": "sdemo03",
+      "date": "2026-12-03",
+      "amount": "4100",
+      "createdAt": "2026-12-03T12:00:00.000Z"
+    },
+    {
+      "id": "sdemo04",
+      "date": "2026-12-04",
+      "amount": "3300",
+      "createdAt": "2026-12-04T12:00:00.000Z"
+    },
+    {
+      "id": "sdemo05",
+      "date": "2026-12-05",
+      "amount": "3900",
+      "createdAt": "2026-12-05T12:00:00.000Z"
+    },
+    {
+      "id": "sdemo06",
+      "date": "2026-12-06",
+      "amount": "4250",
+      "createdAt": "2026-12-06T12:00:00.000Z"
+    },
+    {
+      "id": "sdemo07",
+      "date": "2026-12-07",
+      "amount": "3550",
+      "createdAt": "2026-12-07T12:00:00.000Z"
+    },
+    {
+      "id": "sdemo08",
+      "date": "2026-12-08",
+      "amount": "3400",
+      "createdAt": "2026-12-08T12:00:00.000Z"
+    },
+    {
+      "id": "sdemo09",
+      "date": "2026-12-09",
+      "amount": "3800",
+      "createdAt": "2026-12-09T12:00:00.000Z"
+    },
+    {
+      "id": "sdemo10",
+      "date": "2026-12-10",
+      "amount": "4050",
+      "createdAt": "2026-12-10T12:00:00.000Z"
+    },
+    {
+      "id": "sdemo11",
+      "date": "2026-12-11",
+      "amount": "3600",
+      "createdAt": "2026-12-11T12:00:00.000Z"
+    },
+    {
+      "id": "sdemo12",
+      "date": "2026-12-12",
+      "amount": "3950",
+      "createdAt": "2026-12-12T12:00:00.000Z"
+    },
+    {
+      "id": "sdemo13",
+      "date": "2026-12-13",
+      "amount": "3700",
+      "createdAt": "2026-12-13T12:00:00.000Z"
+    },
+    {
+      "id": "sdemo14",
+      "date": "2026-12-14",
+      "amount": "4050",
+      "createdAt": "2026-12-14T12:00:00.000Z"
+    }
+  ]
+}
